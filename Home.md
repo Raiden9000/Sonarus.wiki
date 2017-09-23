@@ -4,7 +4,7 @@ Welcome to the Sonarus wiki!
 
 Sonarus is a Spotify music player for iOS designed to maximize the sharing and discovery of music. It is primarily a way for me to show off my work. This project is not necessarily intended to go into any kind of production or wide-scale use. The iOS app accomplishes its goal of sharing music by making music social. It allows users to create rooms of which other users can tune-in and listen to what is playing in real-time.
 
-There is an Android version available from another programmer I worked with. We used the same database, and communication between devices is functioning. However, our works are individual and therefore unlinked.
+There is an Android version available from another programmer I worked with. We used the same database, and communication between devices is functioning. However, our works are individual and therefore unlinked. We are working on another, possibly marketable project, and therefore we deem this project finished.
 
 
 
