@@ -14,13 +14,13 @@ There is an Android version available from another programmer I worked with. We 
 
 # Demo
 ## Accessing User Playlists
-![](http://i1130.photobucket.com/albums/m527/ForeverRaiden/Playlists_zpsj77bs53b.gif)
+
 ## Searching For Song
-![](http://s1130.photobucket.com/user/ForeverRaiden/media/Creating-post_zpsjrz1eibx.gif.html)
+
 ## User Creates Public Post For Followers
-![](http://i1130.photobucket.com/albums/m527/ForeverRaiden/Creating-post_zpsjrz1eibx.gif)
+
 ## User Tunes In To Room And Engages Audience
-![](http://i1130.photobucket.com/albums/m527/ForeverRaiden/Tuning-in-to-room_zpsjpdrabgg.gif)
+
 
 
 
