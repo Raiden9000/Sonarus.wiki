@@ -14,13 +14,13 @@ There is an Android version available from another programmer I worked with. We 
 
 # Demo
 ## Accessing User Playlists
-
+![](https://github.com/Raiden9000/Sonarus/blob/master/Playlists.gif)
 ## Searching For Song
-
+![](https://github.com/Raiden9000/Sonarus/blob/master/Search-and-Queue.gif)
 ## User Creates Public Post For Followers
-
+![](https://github.com/Raiden9000/Sonarus/blob/master/Creating-post.gif)
 ## User Tunes In To Room And Engages Audience
-
+![](https://github.com/Raiden9000/Sonarus/blob/master/Tuning-in-to-room.gif)
 
 
 
